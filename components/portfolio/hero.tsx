@@ -6,7 +6,7 @@ import { useCopyEmail } from '@/hooks/use-copy-email'
 import { EMAIL } from '@/lib/portfolio-data'
 
 /** Replace with e.g. '/images/profile.png' to show a real photo/character. */
-const PROFILE_IMAGE: string | null = null
+const PROFILE_IMAGE: string | null = '/images/profile.jpg'
 
 export function Hero() {
   const copyEmail = useCopyEmail()
@@ -24,7 +24,7 @@ export function Hero() {
         <motion.div {...item(0)} className="mx-auto w-full max-w-sm md:max-w-none">
           <div className="relative aspect-[4/5] w-full overflow-hidden rounded-3xl border-2 border-foreground bg-card">
             {PROFILE_IMAGE ? (
-              <img src={PROFILE_IMAGE} alt="유채연(Chenny) 프로필" className="h-full w-full object-cover" />
+              <img src={PROFILE_IMAGE} alt="유채연(Chenny) 프로필 캐릭터 - 브이 포즈를 한 하얀 곰" className="h-full w-full object-cover" />
             ) : (
               <div className="flex h-full w-full flex-col items-center justify-center gap-4 bg-muted text-muted-foreground">
                 <div className="flex size-24 items-center justify-center rounded-full border-2 border-dashed border-foreground/40">
